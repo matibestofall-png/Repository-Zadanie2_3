@@ -1,7 +1,7 @@
 // import static org.junit.jupiter.api.Assertions.assertEquals;
 
 // import org.junit.jupiter.api.Test;
-import java.until.Scanner;
+import java.util.Scanner;
 public class Main {
   public static void main(String[] args) {
    Scanner scanner = new Scanner(System.in);
